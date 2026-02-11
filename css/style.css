@@ -1,0 +1,12 @@
+nav li {
+  display: inline-block;
+  margin-right: 15px;
+}
+
+nav li>a {
+  text-decoration: none;
+}
+
+footer{
+  text-align: center;
+}
